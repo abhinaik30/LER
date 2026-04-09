@@ -7,7 +7,7 @@ export function Header() {
     <header className="w-full py-4 px-6 bg-white/80 backdrop-blur-sm border-b border-gray-100 sticky top-0 z-50">
       <div className="container mx-auto flex items-center justify-between">
         <Link href="/" className="text-xl font-bold text-gray-900">
-          LER Project Showcase
+          Changes 
         </Link>
 
         <nav className="hidden md:flex items-center space-x-8">
